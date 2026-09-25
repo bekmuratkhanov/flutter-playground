@@ -16,7 +16,7 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(
           backgroundColor: Color(0xff16243a),
           title: Text(
-            'TaskFlow',
+            'ToDOlist',
             style: TextStyle(
               color: Colors.white,
               fontSize: 28,
@@ -49,11 +49,10 @@ class MyApp extends StatelessWidget {
             SizedBox(height: 20),
 
             task('Изучить StatefulWidget', 'Flutter', true),
-            task('Сделать проект на ListView', 'Проект', false),
+            task('Сделать проект на ListView', 'Проект', true),
             task('Прочитать 10 страниц книги', 'Чтение', false),
-            task('Потренироваться в Dart', 'Dart', true),
+            task('Посмотреть видео из курса', 'Stepik', true),
             task('Сделать зарядку', 'Здоровье', false),
-            task('Изучить основы HTML/CSS', 'Web', false),
           ],
         ),
         floatingActionButton: FloatingActionButton(
@@ -72,7 +71,7 @@ class MyApp extends StatelessWidget {
         leading: Checkbox(value: checked, onChanged: (value) {}),
         title: Text(title, style: TextStyle(color: Colors.white, fontSize: 17)),
         subtitle: Text(category, style: TextStyle(color: Colors.blue)),
-        trailing: Icon(Icons.delete, color: Colors.redAccent),
+        trailing: Icon(Icons.dangerous, color: Colors.redAccent),
       ),
     );
   }
