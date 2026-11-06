@@ -30,7 +30,7 @@ class _SentBackSt extends State<SentBack> {
               onPressed: () {
                 _returnData(context);
               },
-              child: Text("Send Text Back"),
+              child: Text("Go To Second Page"),
             ),
           ],
         ),
