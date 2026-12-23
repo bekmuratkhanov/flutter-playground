@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "first_name": "Bek",
+      "last_name": "Muratov",
+      "website": "example.com"
+    },
+    {
+      "first_name": "Alex",
+      "last_name": "Smith",
+      "website": "alex.com"
+    }
+  ]
+}
